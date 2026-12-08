@@ -10,8 +10,8 @@ Java Demon 모듈 : 주기적으로 반복 동작해 송수신을 자동으로 �
 JAVA 1.7 이상을 요구합니다.
 
 ## 설치
-[HpnBbnkDemon-1.6.3.zip](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon-1.6.3.zip) 또는 
-[HpnBbnkDemon-1.6.3.tar.gz](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon-1.6.3.tar.gz) 을 다운받아 압축해제하면 됩니다.
+[HpnBbnkDemon-1.6.4.zip](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon-1.6.4.zip) 또는 
+[HpnBbnkDemon-1.6.4.tar.gz](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon-1.6.4.tar.gz) 을 다운받아 압축해제하면 됩니다.
 
 ## 환경설정
 ### Logging (logback.xml)
