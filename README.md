@@ -10,8 +10,8 @@ Java Demon 모듈 : 주기적으로 반복 동작해 송수신을 자동으로 �
 JAVA 1.7 이상을 요구합니다.
 
 ## 설치
-[HpnBbnkDemon-1.6.4.zip](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon-1.6.4.zip) 또는 
-[HpnBbnkDemon-1.6.4.tar.gz](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon-1.6.4.tar.gz) 을 다운받아 압축해제하면 됩니다.
+[HpnBbnkDemon-1.6.5.zip](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon-1.6.5.zip) 또는 
+[HpnBbnkDemon-1.6.5.tar.gz](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon-1.6.5.tar.gz) 을 다운받아 압축해제하면 됩니다.
 
 ## 환경설정
 ### Logging (logback.xml)
@@ -139,6 +139,8 @@ K-에듀파인용 파일명타입 규칙에 따릅니다.
 * 사용하실 DB환경에 알맞은 JDBC 라이브러리(mysql-connector-java-5.1.6-bin.jar, ojdbc14.jar 등..)를 classpath에 포함시킵니다.
 * 법인카드사용내역파일이 수신되면 그내역이 각업무별 table에 insert될것입니다. 
 * cocaDbYn값을 DZN으로 하면 더존TypeDB([더존법카_Mapping_정의서.xlsx](https://hpnfbnk.github.io/HpnBbnkDemon/더존법카_Mapping_정의서.xlsx))에 입력시킬수도 있습니다.
+* cocaDbYn값을 DZN2로 하면 기존(DZN)로직인 매입데이터중 해외사용여부(Abroad) 값이 해외(B)이거나, 해외사용여부(Abroad) 값이 국내(A)이고 매입취소(B)인 건만 DB입력에서
+  무승인매입(NoneApprYN=B)인 건도 DB입력추가.
 
 배치파일송수신내역을 준비된 TABLE에 INSERT시킬수도 있습니다.
 * 첨부된 [TableScheme.sql](https://hpnfbnk.github.io/HpnBbnkDemon/HpnBbnkDemon/TableScheme.sql) 을 참조해 HYPHEN_BBNK_HST TABLE을 만들어 놓습니다.
